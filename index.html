@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="robots" content="noindex,nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>呂學佳 律師｜電子名片</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@500;600;700&family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --navy:#1f3a5f; --navy2:#26405f; --ink:#2d3b4a;
+    --gold:#c3a15b; --cream:#f7f4ee; --line-green:#06C755;
+    --text:#26313c; --muted:#6b7a89; --hair:#e7e1d6;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{
+    font-family:"Noto Sans TC","Microsoft JhengHei",sans-serif;
+    background:radial-gradient(120% 90% at 50% 0%,#243444 0%,#161f29 70%);
+    min-height:100vh; display:flex; flex-direction:column; align-items:center;
+    padding:32px 16px; color:var(--text);
+  }
+  .card{
+    width:100%; max-width:392px; background:#fff; border-radius:20px;
+    overflow:hidden; box-shadow:0 24px 60px rgba(0,0,0,.45);
+  }
+  /* ---- header ---- */
+  .head{
+    background:linear-gradient(160deg,var(--navy2) 0%,var(--navy) 100%);
+    color:#fff; padding:30px 24px 22px; text-align:center; position:relative;
+  }
+  .head::after{content:"";position:absolute;left:0;right:0;bottom:0;height:3px;
+    background:linear-gradient(90deg,transparent,var(--gold),transparent)}
+  .photo{
+    width:96px;height:96px;border-radius:50%;margin:0 auto 14px;
+    background:#dfe4ea;border:2px solid var(--gold);overflow:hidden;
+    display:flex;align-items:flex-end;justify-content:center;
+  }
+  .photo svg{width:78px;height:78px;opacity:.55}
+  .photo .cap{position:absolute;font-size:10px;color:#fff;opacity:.0}
+  .name{font-family:"Noto Serif TC",serif;font-size:27px;font-weight:600;letter-spacing:.06em}
+  .role-en{font-size:13px;color:var(--gold);letter-spacing:.16em;margin-top:5px;font-weight:500}
+  .firm{font-size:13px;color:#c8d3de;margin-top:8px;letter-spacing:.04em}
+  .chips{display:flex;gap:7px;justify-content:center;flex-wrap:wrap;margin-top:14px}
+  .chip{font-size:11.5px;padding:4px 11px;border-radius:20px;
+    background:rgba(255,255,255,.12);border:1px solid rgba(195,161,91,.5);color:#efe7d5}
+  /* ---- body ---- */
+  .body{padding:22px 22px 26px}
+  .pitch{font-family:"Noto Serif TC",serif;font-size:15.5px;color:var(--navy);
+    text-align:center;line-height:1.75;margin-bottom:20px}
+  .btn{display:flex;align-items:center;justify-content:center;gap:9px;
+    width:100%;min-height:52px;border-radius:13px;text-decoration:none;
+    font-size:16px;font-weight:700;letter-spacing:.03em;cursor:pointer;border:none}
+  .btn .sub{font-size:11px;font-weight:400;opacity:.85;margin-left:2px}
+  .btn-line{background:var(--line-green);color:#fff;box-shadow:0 6px 16px rgba(6,199,85,.3)}
+  .btn-call{background:#fff;color:var(--navy);border:1.6px solid var(--navy);margin-top:11px;min-height:48px;font-size:15px}
+  .btn-save{background:var(--navy);color:#fff;margin-top:0;min-height:50px;font-size:15px}
+  .seclabel{display:flex;align-items:center;gap:10px;margin:24px 0 13px;
+    font-size:12px;color:var(--muted);letter-spacing:.22em}
+  .seclabel::before,.seclabel::after{content:"";flex:1;height:1px;background:var(--hair)}
+  .areas{display:grid;grid-template-columns:1fr 1fr;gap:9px}
+  .area{background:var(--cream);border:1px solid var(--hair);border-radius:11px;
+    padding:12px 10px;text-align:center;font-size:13.5px;color:var(--ink);font-weight:500}
+  .area b{display:block;font-family:"Noto Serif TC",serif;font-size:14.5px;color:var(--navy);font-weight:600}
+  .area span{font-size:11px;color:var(--muted);font-weight:400}
+  .rows{margin-top:6px}
+  .row{display:flex;align-items:center;gap:13px;padding:13px 4px;
+    border-bottom:1px solid var(--hair);text-decoration:none;color:var(--text)}
+  .row:last-child{border-bottom:none}
+  .row .ic{width:24px;text-align:center;font-size:17px}
+  .row .lbl{flex:1;font-size:14.5px}
+  .row .val{font-size:12.5px;color:var(--muted)}
+  .row .arw{color:var(--gold);font-size:15px}
+  .qrbox{display:flex;align-items:center;gap:16px;background:var(--cream);
+    border:1px solid var(--hair);border-radius:14px;padding:14px 16px;margin-top:22px}
+  .qrbox img{width:88px;height:88px;border-radius:8px;background:#fff}
+  .qrbox .t{font-family:"Noto Serif TC",serif;font-size:15px;color:var(--navy);font-weight:600}
+  .qrbox .d{font-size:12px;color:var(--muted);margin-top:4px;line-height:1.5}
+  .social{display:flex;justify-content:center;gap:20px;margin-top:20px;font-size:12.5px}
+  .social a{color:var(--muted);text-decoration:none}
+  .social a b{color:var(--navy)}
+  .foot{text-align:center;font-size:11px;color:var(--muted);
+    margin-top:18px;padding-top:15px;border-top:1px solid var(--hair);line-height:1.7}
+  .note{max-width:392px;margin:14px auto 0;font-size:11px;color:#8a97a4;text-align:center;line-height:1.6}
+</style>
+</head>
+<body>
+  <main class="card">
+    <header class="head">
+      <div class="photo" title="專業照待補">
+        <svg viewBox="0 0 64 64" fill="#8a97a4"><path d="M32 33c7.2 0 13-5.8 13-13S39.2 7 32 7 19 12.8 19 20s5.8 13 13 13zm0 5c-9.4 0-27 4.8-27 14v5h54v-5c0-9.2-17.6-14-27-14z"/></svg>
+      </div>
+      <div class="name">呂學佳</div>
+      <div class="role-en">ATTORNEY&nbsp;·&nbsp;CPA</div>
+      <div class="firm">志學法律事務所　主持律師</div>
+      <div class="chips">
+        <span class="chip">律師 × 會計師</span>
+        <span class="chip">雙碩士</span>
+        <span class="chip">全國執業</span>
+      </div>
+    </header>
+
+    <section class="body">
+      <p class="pitch">法律與財會雙專業，<br>陪你面對眼前的障礙</p>
+
+      <a class="btn btn-line" href="https://line.me/R/ti/p/@745mvbaf" target="_blank" rel="noopener">
+        💬 加 LINE・預約諮詢 <span class="sub">首次 30 分免費</span>
+      </a>
+      <a class="btn btn-call" href="tel:0797300065">📞 撥打事務所　07-9730065</a>
+
+      <div class="seclabel">專業領域</div>
+      <div class="areas">
+        <div class="area"><b>財稅</b><span>行政救濟・稅務規劃</span></div>
+        <div class="area"><b>公司治理</b><span>商務・企業顧問</span></div>
+        <div class="area"><b>家族傳承</b><span>繼承・遺產規劃</span></div>
+        <div class="area"><b>不動產</b><span>財產爭議・借名</span></div>
+      </div>
+
+      <div class="rows">
+        <a class="row" href="mailto:charleshclu@gmail.com">
+          <span class="ic">✉️</span><span class="lbl">Email</span>
+          <span class="val">charleshclu@gmail.com</span>
+        </a>
+        <a class="row" href="https://www.chihsueh.com" target="_blank" rel="noopener">
+          <span class="ic">🌐</span><span class="lbl">完整資歷・事務所官網</span>
+          <span class="arw">→</span>
+        </a>
+        <a class="row" href="https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E4%B8%89%E6%B0%91%E5%8D%80%E6%B0%91%E6%97%8F%E4%B8%80%E8%B7%AF80%E8%99%9F" target="_blank" rel="noopener">
+          <span class="ic">📍</span><span class="lbl">事務所位置・導航</span>
+          <span class="val">三民區民族一路80號</span>
+        </a>
+      </div>
+
+      <button class="btn btn-save" onclick="saveVCard()" style="margin-top:20px">＋ 存入手機通訊錄</button>
+
+      <div class="qrbox">
+        <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAfAAAAHwCAIAAADWzqqxAAAJjklEQVR4nO3d0W0rNxRFUStwPaogHaTedJAK1NCkgwCDiJjLzbX+n0yP5m3w6/h1XdcPAPv74+kDAPAdgg4QIegAEYIOECHoABGCDhAh6AARgg4QIegAEYIOECHoABGCDhAh6AARgg4QIegAEb93/8H7z7/WnORQn3/+3vr53z3/NKuf5+rvd/fP57vP3w0dIELQASIEHSBC0AEiBB0gQtABIgQdIELQASIEHSBC0AEiBB0gQtABIgQdIELQASIEHeDUPfTT9rJ339eedv5pe9mr9753/31PO89qq98HN3SACEEHiBB0gAhBB4gQdIAIQQeIEHSACEEHiBB0gAhBB4gQdIAIQQeIEHSACEEHiBB0gIjle+h32Y/+7vOZtjc9bc999/dt9/39u3b/vlZzQweIEHSACEEHiBB0gAhBB4gQdIAIQQeIEHSACEEHiBB0gAhBB4gQdIAIQQeIEHSACEEHiBi3h85ee9n22fd6ntP2xPkuN3SACEEHiBB0gAhBB4gQdIAIQQeIEHSACEEHiBB0gAhBB4gQdIAIQQeIEHSACEEHiBB0gAh76Pyvfe3Vdt9zn7Y/Pu375bvc0AEiBB0gQtABIgQdIELQASIEHSBC0AEiBB0gQtABIgQdIELQASIEHSBC0AEiBB0gQtABIsbtodtrfna/e9p5pp1/9/d52vtz17TzTOOGDhAh6AARgg4QIegAEYIOECHoABGCDhAh6AARgg4QIegAEYIOECHoABGCDhAh6AARgg4QsXwPffXeNHvtZfv8Z5/PNPrwXW7oABGCDhAh6AARgg4QIegAEYIOECHoABGCDhAh6AARgg4QIegAEYIOECHoABGCDhAh6AARr+u6nj4DC03bH79r2nnuWr1XPu358yw3dIAIQQeIEHSACEEHiBB0gAhBB4gQdIAIQQeIEHSACEEHiBB0gAhBB4gQdIAIQQeIEHSAU/fQp+1rT9trtk/97PO5a/f3Z/f/X6ed5734893QASIEHSBC0AEiBB0gQtABIgQdIELQASIEHSBC0AEiBB0gQtABIgQdIELQASIEHSBC0AEiflf/gN33haftNU8z7fmfZtr7Oe08d+3+frqhA0QIOkCEoANECDpAhKADRAg6QISgA0QIOkCEoANECDpAhKADRAg6QISgA0QIOkCEoANEvK7r+plk2r727vvIuz8f+917Pc/V/P/6b27oABGCDhAh6AARgg4QIegAEYIOECHoABGCDhAh6AARgg4QIegAEYIOECHoABGCDhAh6ACn7qFP21+edp7dzz9tD/2uad/v7u/DXdO+3/fmz/MuN3SACEEHiBB0gAhBB4gQdIAIQQeIEHSACEEHiBB0gAhBB4gQdIAIQQeIEHSACEEHiBB0gIjf3feRT9t3Xm3avvlqp32/p+2Dfw57/m7oABGCDhAh6AARgg4QIegAEYIOECHoABGCDhAh6AARgg4QIegAEYIOECHoABGCDhAh6AARy/fQp5m2B33aeab9vrvvv087z2new56/GzpAhKADRAg6QISgA0QIOkCEoANECDpAhKADRAg6QISgA0QIOkCEoANECDpAhKADRAg6QMS4PfRp+9SrP3/13vfudn/+0/blV9v9/Lv/vm7oABGCDhAh6AARgg4QIegAEYIOECHoABGCDhAh6AARgg4QIegAEYIOECHoABGCDhAh6AARr+u6fiaxj/zs/vK0z9/9/Zm2dz9tX37aeXbnhg4QIegAEYIOECHoABGCDhAh6AARgg4QIegAEYIOECHoABGCDhAh6AARgg4QIegAEYIOEPG7+gdM2zs+bR989z3x3d+f3X/f086/2uo+uKEDRAg6QISgA0QIOkCEoANECDpAhKADRAg6QISgA0QIOkCEoANECDpAhKADRAg6QISgA0Qs30Oftr88bd989edPO8+0vfW77HG3vTd/P93QASIEHSBC0AEiBB0gQtABIgQdIELQASIEHSBC0AEiBB0gQtABIgQdIELQASIEHSBC0AFO3UPffS949fmnPZ9p55m2J77781m9X7/atD39z7C/33CXGzpAhKADRAg6QISgA0QIOkCEoANECDpAhKADRAg6QISgA0QIOkCEoANECDpAhKADRAg6QMTruq6nzzDatL3paee5a9qe9WnnWc37/yw3dIAIQQeIEHSACEEHiBB0gAhBB4gQdIAIQQeIEHSACEEHiBB0gAhBB4gQdIAIQQeIEHSAiN+7/8B+9LPPZ5rTft/T9sSnff60vx/wHvb3CdzQASIEHSBC0AEiBB0gQtABIgQdIELQASIEHSBC0AEiBB0gQtABIgQdIELQASIEHSBC0AEiXtd1PX0GNt6bXm33ffDdf9/V5znt+3ovfv5u6AARgg4QIegAEYIOECHoABGCDhAh6AARgg4QIegAEYIOECHoABGCDhAh6AARgg4QIegAEb+77xHvbvXe9LS95t3ft9XPc3fT3p/PsD331dzQASIEHSBC0AEiBB0gQtABIgQdIELQASIEHSBC0AEiBB0gQtABIgQdIELQASIEHSBC0AFO3UO/67Q94tX716ftce++5777+e+adp5pVj8fN3SACEEHiBB0gAhBB4gQdIAIQQeIEHSACEEHiBB0gAhBB4gQdIAIQQeIEHSACEEHiBB0gIjle+h3Tdvvtu/87H736vdh2n79ac9ntffm7+fd87ihA0QIOkCEoANECDpAhKADRAg6QISgA0QIOkCEoANECDpAhKADRAg6QISgA0QIOkCEoANEjNtDp233ferTns+0vwcwbf/9M+z9dEMHiBB0gAhBB4gQdIAIQQeIEHSACEEHiBB0gAhBB4gQdIAIQQeIEHSACEEHiBB0gAhBB4iwh76ZaXvWu+9HTzPt+Ux73+76DHv/V3NDB4gQdIAIQQeIEHSACEEHiBB0gAhBB4gQdIAIQQeIEHSACEEHiBB0gAhBB4gQdIAIQQeIGLeHPm1PeZppe9mn2f39XP3+rN5PX33+z+LzrOaGDhAh6AARgg4QIegAEYIOECHoABGCDhAh6AARgg4QIegAEYIOECHoABGCDhAh6AARgg4QsXwP3R73s89z9V7ztO93973vu6btg/Ps83dDB4gQdIAIQQeIEHSACEEHiBB0gAhBB4gQdIAIQQeIEHSACEEHiBB0gAhBB4gQdIAIQQeIeF3X9fQZAPgCN3SACEEHiBB0gAhBB4gQdIAIQQeIEHSACEEHiBB0gAhBB4gQdIAIQQeIEHSACEEHiBB0gJ+GfwEcDjMZZ9w4/gAAAABJRU5ErkJggg==" alt="加 LINE QR">
+        <div>
+          <div class="t">掃碼加 LINE</div>
+          <div class="d">預約諮詢・首次 30 分鐘免費<br>@745mvbaf</div>
+        </div>
+      </div>
+
+      <div class="social">
+        <a href="https://instagram.com/fussy_lawyer" target="_blank" rel="noopener">Instagram <b>@fussy_lawyer</b></a>
+        <a href="https://www.chihsueh.com" target="_blank" rel="noopener">Facebook <b>粉專</b></a>
+      </div>
+
+      <div class="foot">
+        志學法律事務所<br>
+        高雄市三民區民族一路80號2樓之1 A04室（長谷世貿聯合國大樓50層）
+      </div>
+    </section>
+  </main>
+
+  <p class="note">＊原型稿：專業照、手機為佔位待補；Facebook 連結、英文名待確認。分享 QR 目前指向「加 LINE」，部署取得網址後可換成「分享此電子名片」。</p>
+
+<script>
+function saveVCard(){
+  var v=[
+    "BEGIN:VCARD","VERSION:3.0",
+    "N:呂;學佳;;;","FN:呂學佳",
+    "ORG:志學法律事務所","TITLE:主持律師（律師・會計師）",
+    "TEL;TYPE=WORK,VOICE:07-9730065",
+    "EMAIL;TYPE=WORK:charleshclu@gmail.com",
+    "ADR;TYPE=WORK:;;高雄市三民區民族一路80號2樓之1 A04室;高雄市;;;台灣",
+    "URL:https://www.chihsueh.com",
+    "NOTE:律師 × 會計師 雙證照・雙碩士｜加 LINE @745mvbaf 預約諮詢",
+    "END:VCARD"
+  ].join("\r\n");
+  var blob=new Blob([v],{type:"text/vcard;charset=utf-8"});
+  var a=document.createElement("a");
+  a.href=URL.createObjectURL(blob); a.download="呂學佳律師.vcf";
+  document.body.appendChild(a); a.click(); document.body.removeChild(a);
+}
+</script>
+</body>
+</html>
